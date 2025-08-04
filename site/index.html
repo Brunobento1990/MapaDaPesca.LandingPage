@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa da Pesca</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", sans-serif;
+        background: #f6f8fb;
+        color: #111;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1rem 2rem;
+        background-color: #fff;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+      }
+
+      header h2 {
+        margin: 0;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 0.5rem;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+      }
+
+      .btn-login {
+        background-color: #1976d2;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        text-decoration: none;
+      }
+
+      .hero {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        padding: 4rem 2rem;
+        gap: 2rem;
+      }
+
+      .hero-text {
+        max-width: 500px;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero h1 span {
+        color: #1976d2;
+      }
+
+      .hero p {
+        margin-bottom: 2rem;
+        color: #555;
+      }
+
+      .hero-buttons a {
+        padding: 0.75rem 1.5rem;
+        border-radius: 6px;
+        margin-right: 1rem;
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-block;
+      }
+
+      .btn-primary {
+        background-color: #1976d2;
+        color: #fff;
+      }
+
+      .btn-outline {
+        border: 2px solid #1976d2;
+        color: #1976d2;
+      }
+
+      .hero img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .section {
+        padding: 3rem 2rem;
+        text-align: center;
+      }
+
+      .cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .card {
+        background: #fff;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        width: 250px;
+      }
+
+      .card img {
+        width: 50px;
+        margin-bottom: 1rem;
+      }
+
+      .card h3 {
+        margin: 0.5rem 0;
+        color: #1976d2;
+      }
+      footer {
+        background-color: #1976d2;
+        color: white;
+        padding: 2rem 1rem;
+        text-align: center;
+        font-size: 0.95rem;
+      }
+
+      .footer-content p {
+        margin: 0.5rem 0;
+      }
+
+      .footer-content a {
+        color: #fff;
+        text-decoration: underline;
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        nav {
+          justify-content: center;
+          margin-top: 1rem;
+        }
+
+        .hero-buttons a {
+          margin-bottom: 1rem;
+        }
+        footer {
+          font-size: 0.85rem;
+          padding: 1.5rem 1rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h2>Mapa da Pesca</h2>
+      <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sistema">Sistema</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#contato">Contato</a>
+        <a href="https://guia.mapadapesca.site/login" class="btn-login"
+          >Login</a
+        >
+      </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <h1>Gerenciamento completo para <span>Guia de Pesca</span></h1>
+        <p>
+          Sistema web com automação de agenda, finanças e atendimento. Seja
+          parceiro e tenha toda qualidade do Mapa da Pesca.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://guia.mapadapesca.site" class="btn-primary"
+            >Saiba Mais</a
+          >
+        </div>
+      </div>
+      <img src="img/home.png" alt="Sistema completo" width="300" />
+    </section>
+
+    <section class="section" id="sistema">
+      <h2>Conheça o Sistema</h2>
+      <p>Interface moderna e intuitiva para máxima produtividade</p>
+      <div class="cards">
+        <div class="card">
+          <img src="img/home.png" alt="Dashboard" />
+          <h3>Dashboard Principal</h3>
+          <p>Visão geral completa do seu negócio de pesca.</p>
+        </div>
+        <div class="card">
+          <img src="img/agenda.png" alt="Agenda" />
+          <h3>Agenda</h3>
+          <p>Controle total das datas disponíveis e bloqueadas.</p>
+        </div>
+        <div class="card">
+          <img src="img/embarcacao.png" alt="Cadastro" />
+          <h3>Cadastro de Embarcações</h3>
+          <p>Informações sempre organizadas e acessíveis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="funcionalidades">
+      <h2>Principais Funcionalidades</h2>
+      <p>
+        Tudo o que você precisa para gerenciar seu trabalho como guia de pesca
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>Automação de Tarefas</h3>
+          <p>Ganhe tempo com processos automáticos.</p>
+        </div>
+        <div class="card">
+          <h3>Agenda Online</h3>
+          <p>Gerencie suas datas com praticidade.</p>
+        </div>
+        <div class="card">
+          <h3>Financeiro Integrado</h3>
+          <p>Controle recebimentos e despesas com facilidade.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contato">
+      <h2>Entre em contato para mais detalhes</h2>
+      <p>(47) 99996-4106</p>
+    </section>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2025 Mapa da Pesca LTDA. Todos os direitos reservados.</p>
+        <p>
+          Email para contato:
+          <a href="mailto:brunobentocaina@gmail.com"
+            >brunobentocaina@gmail.com</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
